@@ -1,0 +1,7 @@
+{
+  "name": "TestBench Industrial Monitor",
+  "description": "A comprehensive industrial IoT dashboard for monitoring factory assets, analyzing vibration trends, and guiding maintenance procedures.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
